@@ -1,4 +1,8 @@
-# VHS script for docs/demo.gif (docs/demo.md). Calls two Perron tools directly, without a model.
+# VHS script for docs/demo.gif: two Perron tools called directly over MCP, without a model.
+# Record from the repository root (live data, tomorrow's date):
+#   docker compose up -d --wait
+#   docker build -t perron-demo docs/demo
+#   docker run --rm --network perron_default -v "$PWD:/vhs" perron-demo docs/demo/demo.tape
 Output docs/demo.gif
 
 Require perron

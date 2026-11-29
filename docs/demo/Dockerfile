@@ -1,4 +1,4 @@
-# Image for recording docs/demo.gif with VHS: VHS plus Node and the MCP Inspector CLI (docs/demo.md).
+# Image for recording docs/demo.gif with VHS: VHS plus Node and the MCP Inspector CLI (see demo.tape).
 FROM node:24.22.2-trixie-slim AS node
 RUN npm install -g @modelcontextprotocol/inspector@2.14.0
 

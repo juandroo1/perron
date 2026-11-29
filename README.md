@@ -19,7 +19,7 @@ The goal is an honest, reproducible comparison, not a leaderboard Perron has to 
 
 ![Two Perron tools called directly over MCP: a trip with a minimum transfer time, then candidates for an ambiguous stop name](docs/demo.gif)
 
-*Two tool calls over MCP, without a model, recorded with VHS ([how](docs/demo.md)).*
+*Two tool calls over MCP, without a model, recorded with [VHS](docs/demo/demo.tape).*
 
 ## Architecture
 
