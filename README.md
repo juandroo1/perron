@@ -364,4 +364,4 @@ Timetable data: [opentransportdata.swiss](https://opentransportdata.swiss), via 
 
 ## License
 
-[MIT](LICENSE)
+Perron's code is under the [MIT License](LICENSE). The foreign MCP servers in the benchmark (all MIT), the timetable data and what of them the repository holds are listed in [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md). The foreign servers run unchanged in pinned versions and are only compared; their results are reported as measured.

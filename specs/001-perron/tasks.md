@@ -42,5 +42,5 @@ Immer nur einen Task gleichzeitig bearbeiten. Ein Task ist erst erledigt, wenn d
 ## Phase 5 – Portfolio
 
 - [x] 5.1 README: Leitfrage, Architekturdiagramm, Ergebnistabellen und Diagramm, Methodik und Fairness-Regeln, Erkenntnisse zum Tool-Design, bekannte Grenzen, GIF einer Session in Claude Code, Hinweis auf den SDD-Workflow (GIF: direkte Tool-Aufrufe statt Claude-Session, siehe Entscheidungsprotokoll 2026-11-29)
-- [ ] 5.2 Lizenzfrage geklärt, Autoren der fremden Server optional vorab informiert
+- [x] 5.2 Lizenzfrage geklärt, Autoren der fremden Server optional vorab informiert (Autoren nicht informiert, siehe Entscheidungsprotokoll 2026-11-29)
 - [ ] 5.3 Optional: kurzer Blogpost oder LinkedIn-Beitrag mit den wichtigsten Erkenntnissen
