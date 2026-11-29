@@ -1,28 +1,21 @@
 # Demo recording
 
-Script for `docs/demo.gif`, the short Claude Code session shown at the top of the README. It shows two things Perron's tools do: a minimum transfer time and candidates for an ambiguous stop name.
+`docs/demo.gif` at the top of the README shows two Perron tools called directly over MCP, without a model: a trip with a minimum transfer time (`plan_trip`) and candidates for an ambiguous stop name (`get_departures`). It is recorded with [VHS](https://github.com/charmbracelet/vhs) in Docker, so anyone can record it again with live data.
 
-## Setup
+## Files
 
-```bash
-docker compose up -d --wait        # Perron MCP on http://127.0.0.1:8080/mcp
-claude                             # in the repository; approve the project server "perron" once
-```
-
-- Terminal about 100 × 30 characters, a large font, light or dark theme.
-- Nothing personal on screen: no account or `/status` view, no `.env`, no API keys, no paths with a user name if possible.
-
-## Prompts
-
-1. `Wie komme ich morgen um 8 Uhr von Bern nach Zermatt? Ich habe schweres Gepäck und brauche mindestens 10 Minuten zum Umsteigen.`
-   Claude calls `plan_trip` with `min_transfer_minutes: 10` and answers with a connection.
-2. `Und welche Abfahrten gibt es morgen um 7 ab Buchs?`
-   Perron lists the candidates (Buchs AG, Buchs SG …) and Claude asks which one is meant.
-
-Approve the tool calls when Claude Code asks.
+- `docs/demo/demo.tape`: the VHS script (commands, terminal size, timing).
+- `docs/demo/perron.sh`: the `perron <tool> key=value …` helper used in the recording; it calls the tool with the [MCP Inspector](https://github.com/modelcontextprotocol/inspector) CLI and prints the text result.
+- `docs/demo/Dockerfile`: VHS 0.12.1 with Node 24 and the MCP Inspector 2.14.0.
 
 ## Recording
 
-- Windows: [ScreenToGif](https://www.screentogif.com/), recording only the terminal window, about 10 frames per second.
-- Cut the waiting time for the model, keep the tool calls and the answers readable; about 20 to 40 seconds in total.
-- Save as `docs/demo.gif`, at most 5 MB.
+```bash
+docker compose up -d --wait                                    # Perron MCP on the Compose network
+docker build -t perron-demo docs/demo
+docker run --rm --network perron_default -v "$PWD:/vhs" perron-demo docs/demo/demo.tape
+```
+
+The recording uses tomorrow's date (Europe/Zurich) and two calls to transport.opendata.ch. Keep the GIF under 5 MB.
+
+The helper also works outside the recording, for example against the published port: `PERRON_URL=http://127.0.0.1:8080/mcp docs/demo/perron.sh find_stops query=Bern` (needs `mcp-inspector` and `jq`).

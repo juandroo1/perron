@@ -17,7 +17,9 @@ The goal is an honest, reproducible comparison, not a leaderboard Perron has to 
 - The cost per solved task follows the size of the tool definitions and the number of calls. Seven tools instead of three cost 46 % more per solved task, one-sentence descriptions 34 % less.
 - What did make tasks fail were missing capabilities, not wording. No server could ask for a minimum transfer time until Perron got one, and incomplete tool output (arrivals without times) made the smaller model fail where the larger one worked around it.
 
-![Perron in Claude Code: a trip with a minimum transfer time, then candidates for an ambiguous stop name](docs/demo.gif)
+![Two Perron tools called directly over MCP: a trip with a minimum transfer time, then candidates for an ambiguous stop name](docs/demo.gif)
+
+*Two tool calls over MCP, without a model, recorded with VHS ([how](docs/demo.md)).*
 
 ## Architecture
 
