@@ -124,7 +124,7 @@ Es gibt bewusst kein Ziel «Perron muss gewinnen». Das Ziel ist ein ehrlicher V
 
 ## 9. Offene Fragen
 
-- Lizenzen der fremden Server prüfen, bevor Ergebnisse mit Namen veröffentlicht werden. Den Autoren die Ergebnisse vorab zeigen?
+- ~~Lizenzen der fremden Server prüfen, bevor Ergebnisse mit Namen veröffentlicht werden. Den Autoren die Ergebnisse vorab zeigen?~~ Geklärt in Task 5.2: alle MIT, Hinweise in `THIRD-PARTY-NOTICES.md`; die Autoren werden nicht informiert (Entscheidungsprotokoll 2026-11-29).
 - Störungen und Auslastung später im eigenen Server ergänzen? Seit November 2026 liefert transport.opendata.ch eine Auslastungsprognose (`capacity1st`/`capacity2nd`) ohne zusätzlichen Key; Perron könnte die Fähigkeit `occupancy` damit abdecken.
 - `get_departures` um die weiteren Halte ergänzen (z. B. Parameter `stops_at`)? Die API liefert sie (`passList`), mitgeliefert kosten sie aber viele Tokens. Heute beantwortet `plan_trip` Fragen wie «hält der Zug in Thun?» (Task 2.3).
 - Bench als wiederverwendbares Werkzeug für beliebige MCP-Server veröffentlichen (`dotnet tool`)?
